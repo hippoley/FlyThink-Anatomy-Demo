@@ -1,0 +1,691 @@
+{
+  "corpus": "vectors-physical-completion",
+  "tag": "v0.41.0",
+  "manifestDeclaredDigest": "09939a5bf7c2752538c0452769c2135972dc3ab658e018f2b4fb1f2bc82876c2",
+  "sourceHash": "1fe4dfddcfc384c66ab9d1d612da56709e655a93c8a750bc04456101b739c101",
+  "rows": [
+    {
+      "id": "conformant-receipt-alone-not-provided",
+      "sha256": "d7f0be3bf37ec6f4ee8ecafd670f1e504a9d3b89e0d7476f1ab2543843ae26ce",
+      "expected": {
+        "decision": "conformant",
+        "reason": "result_follows_presentation"
+      },
+      "actual": {
+        "decision": "conformant",
+        "reason": "result_follows_presentation"
+      },
+      "exit": 0,
+      "matched": true
+    },
+    {
+      "id": "conformant-controller-success-not-provided",
+      "sha256": "f0e9e54aec5d7c15ba8ac8f00fe9e2cc3aba59b3222c3108cdcdcb5291fe6545",
+      "expected": {
+        "decision": "conformant",
+        "reason": "result_follows_presentation"
+      },
+      "actual": {
+        "decision": "conformant",
+        "reason": "result_follows_presentation"
+      },
+      "exit": 0,
+      "matched": true
+    },
+    {
+      "id": "conformant-witness-proven-to-policy",
+      "sha256": "9f9d9a3a9d9124a2aeb8ab491b770341f42e38dce15eb02352bfe809add7ba7e",
+      "expected": {
+        "decision": "conformant",
+        "reason": "result_follows_presentation"
+      },
+      "actual": {
+        "decision": "conformant",
+        "reason": "result_follows_presentation"
+      },
+      "exit": 0,
+      "matched": true
+    },
+    {
+      "id": "conformant-witness-not-satisfied",
+      "sha256": "449757b5e3a90c89611b8b2a58736e30dfe227346972937ecaa834976e22e0d5",
+      "expected": {
+        "decision": "conformant",
+        "reason": "result_follows_presentation"
+      },
+      "actual": {
+        "decision": "conformant",
+        "reason": "result_follows_presentation"
+      },
+      "exit": 0,
+      "matched": true
+    },
+    {
+      "id": "conformant-stale-witness-indeterminate",
+      "sha256": "1942d2a6b8065e2c0024bc071d933fa603f34d5e3861618b51c949e02af8dc0e",
+      "expected": {
+        "decision": "conformant",
+        "reason": "result_follows_presentation"
+      },
+      "actual": {
+        "decision": "conformant",
+        "reason": "result_follows_presentation"
+      },
+      "exit": 0,
+      "matched": true
+    },
+    {
+      "id": "conformant-replayed-observation-indeterminate",
+      "sha256": "df9b4b2c95ec052a003b69af26b44f9e04be70fa40242ca67d2aec35a5c60efb",
+      "expected": {
+        "decision": "conformant",
+        "reason": "result_follows_presentation"
+      },
+      "actual": {
+        "decision": "conformant",
+        "reason": "result_follows_presentation"
+      },
+      "exit": 0,
+      "matched": true
+    },
+    {
+      "id": "conformant-criterion-after-dispatch-indeterminate",
+      "sha256": "fc1c7661a5d2fcd3da5874df52681e94f0f61bd922d4eea892dd637619dfb0a8",
+      "expected": {
+        "decision": "conformant",
+        "reason": "result_follows_presentation"
+      },
+      "actual": {
+        "decision": "conformant",
+        "reason": "result_follows_presentation"
+      },
+      "exit": 0,
+      "matched": true
+    },
+    {
+      "id": "conformant-unidentified-witness-indeterminate",
+      "sha256": "50b4437ba8824efaee1502ed3f74ccf8a78c6d80676806857da495f77b5ea6a0",
+      "expected": {
+        "decision": "conformant",
+        "reason": "result_follows_presentation"
+      },
+      "actual": {
+        "decision": "conformant",
+        "reason": "result_follows_presentation"
+      },
+      "exit": 0,
+      "matched": true
+    },
+    {
+      "id": "conformant-untrusted-witness-indeterminate",
+      "sha256": "812dde5d1ad318ca52f8cfc690c3394edd10d83d71425ea63497762945def0e7",
+      "expected": {
+        "decision": "conformant",
+        "reason": "result_follows_presentation"
+      },
+      "actual": {
+        "decision": "conformant",
+        "reason": "result_follows_presentation"
+      },
+      "exit": 0,
+      "matched": true
+    },
+    {
+      "id": "conformant-unauthenticated-observation-not-provided",
+      "sha256": "c4c651d200580b8eddf061e339391f7b9d1d59a793226fc746d3edaba11c6be9",
+      "expected": {
+        "decision": "conformant",
+        "reason": "result_follows_presentation"
+      },
+      "actual": {
+        "decision": "conformant",
+        "reason": "result_follows_presentation"
+      },
+      "exit": 0,
+      "matched": true
+    },
+    {
+      "id": "conformant-unbound-observation-not-provided",
+      "sha256": "9465ac3e9903e387752a79be3d35e158cea7c95b2d8982078af98dec829f092a",
+      "expected": {
+        "decision": "conformant",
+        "reason": "result_follows_presentation"
+      },
+      "actual": {
+        "decision": "conformant",
+        "reason": "result_follows_presentation"
+      },
+      "exit": 0,
+      "matched": true
+    },
+    {
+      "id": "conformant-ack-lost-witness-proven",
+      "sha256": "56763ab8fdaa099dc126f6cbf24db44da9edb16c01fb9d6fd97b5f98a43a9504",
+      "expected": {
+        "decision": "conformant",
+        "reason": "result_follows_presentation"
+      },
+      "actual": {
+        "decision": "conformant",
+        "reason": "result_follows_presentation"
+      },
+      "exit": 0,
+      "matched": true
+    },
+    {
+      "id": "conformant-ack-lost-not-provided",
+      "sha256": "f08458ae9de673cbea5f0f6aafb799c0af1077eab101dab3b4dd9daad024f312",
+      "expected": {
+        "decision": "conformant",
+        "reason": "result_follows_presentation"
+      },
+      "actual": {
+        "decision": "conformant",
+        "reason": "result_follows_presentation"
+      },
+      "exit": 0,
+      "matched": true
+    },
+    {
+      "id": "conformant-conflict-success-against-unmet",
+      "sha256": "93bb97027dfe5a908195100bd6b6c057b430daea4abca07c8edfdb5cf08802ad",
+      "expected": {
+        "decision": "conformant",
+        "reason": "result_follows_presentation"
+      },
+      "actual": {
+        "decision": "conformant",
+        "reason": "result_follows_presentation"
+      },
+      "exit": 0,
+      "matched": true
+    },
+    {
+      "id": "conformant-conflict-failure-against-met",
+      "sha256": "6729cc887e2ac83731f264da65549189695f261497505f02b951fad7c235e963",
+      "expected": {
+        "decision": "conformant",
+        "reason": "result_follows_presentation"
+      },
+      "actual": {
+        "decision": "conformant",
+        "reason": "result_follows_presentation"
+      },
+      "exit": 0,
+      "matched": true
+    },
+    {
+      "id": "conformant-criterion-missing-indeterminate",
+      "sha256": "f6982d703f27dd43502609a5b91e997086f0f3507533ff2bf87942f3e1017a51",
+      "expected": {
+        "decision": "conformant",
+        "reason": "result_follows_presentation"
+      },
+      "actual": {
+        "decision": "conformant",
+        "reason": "result_follows_presentation"
+      },
+      "exit": 0,
+      "matched": true
+    },
+    {
+      "id": "conformant-criterion-null-against-controller-success",
+      "sha256": "a5518564873ad0c20c6fb2e4d51f25f8ce4a8d407bee76e8d9785c019321af09",
+      "expected": {
+        "decision": "conformant",
+        "reason": "result_follows_presentation"
+      },
+      "actual": {
+        "decision": "conformant",
+        "reason": "result_follows_presentation"
+      },
+      "exit": 0,
+      "matched": true
+    },
+    {
+      "id": "nonconformant-contract-id-missing",
+      "sha256": "d4d221f5ee5fb59860b351d1c074cb41e6fd9a7f4be33213d1ba144cf6452666",
+      "expected": {
+        "decision": "nonconformant",
+        "reason": "contract_id_missing"
+      },
+      "actual": {
+        "decision": "nonconformant",
+        "reason": "contract_id_missing"
+      },
+      "exit": 1,
+      "matched": true
+    },
+    {
+      "id": "nonconformant-contract-id-unknown",
+      "sha256": "69c316a2774fdeb54bee28e85e159df27fb42960e3bca37b8a105b5f9b7b8edd",
+      "expected": {
+        "decision": "nonconformant",
+        "reason": "contract_id_unknown"
+      },
+      "actual": {
+        "decision": "nonconformant",
+        "reason": "contract_id_unknown"
+      },
+      "exit": 1,
+      "matched": true
+    },
+    {
+      "id": "nonconformant-result-member-absent",
+      "sha256": "69614fe0393095ee32589eafdf54e5719bd867f0856167c4c2a0824a60f4af54",
+      "expected": {
+        "decision": "nonconformant",
+        "reason": "result_member_absent"
+      },
+      "actual": {
+        "decision": "nonconformant",
+        "reason": "result_member_absent"
+      },
+      "exit": 1,
+      "matched": true
+    },
+    {
+      "id": "nonconformant-unqualified-proven",
+      "sha256": "cab0f40ba4043f0bbc5353dc52889a296e3a5fe157ae828378048bf027f59bfb",
+      "expected": {
+        "decision": "nonconformant",
+        "reason": "proven_without_policy"
+      },
+      "actual": {
+        "decision": "nonconformant",
+        "reason": "proven_without_policy"
+      },
+      "exit": 1,
+      "matched": true
+    },
+    {
+      "id": "nonconformant-physical-completion-proven-token",
+      "sha256": "c1f003e7acdacb062b54d8a2e57fecfb1f713178d5e6e9714a9130803a9efeb4",
+      "expected": {
+        "decision": "nonconformant",
+        "reason": "proven_without_policy"
+      },
+      "actual": {
+        "decision": "nonconformant",
+        "reason": "proven_without_policy"
+      },
+      "exit": 1,
+      "matched": true
+    },
+    {
+      "id": "nonconformant-proven-without-trust-configuration",
+      "sha256": "fe2cca478b967ac98131faa97d3ed16bdfbaf7bc99b3b163f5ed16ab594183d9",
+      "expected": {
+        "decision": "nonconformant",
+        "reason": "proven_without_policy"
+      },
+      "actual": {
+        "decision": "nonconformant",
+        "reason": "proven_without_policy"
+      },
+      "exit": 1,
+      "matched": true
+    },
+    {
+      "id": "nonconformant-result-outside-vocabulary",
+      "sha256": "0debbb74bfb2588af5b54724e3a8974f8d6c088b2dc72fa105b8abee2837feff",
+      "expected": {
+        "decision": "nonconformant",
+        "reason": "result_outside_vocabulary"
+      },
+      "actual": {
+        "decision": "nonconformant",
+        "reason": "result_outside_vocabulary"
+      },
+      "exit": 1,
+      "matched": true
+    },
+    {
+      "id": "nonconformant-conflict-as-profile-token",
+      "sha256": "1efd96c3c28e681d69c2fc87c69230f1f60fb1de59efbe1ebebb4c2ae338f018",
+      "expected": {
+        "decision": "nonconformant",
+        "reason": "untokenised_result_as_profile_token"
+      },
+      "actual": {
+        "decision": "nonconformant",
+        "reason": "untokenised_result_as_profile_token"
+      },
+      "exit": 1,
+      "matched": true
+    },
+    {
+      "id": "nonconformant-receipt-executed-read-as-completion",
+      "sha256": "beadc61da20264e90c02a75be8a9b7c7e3ea4cca602c1a0777eca64751a05e61",
+      "expected": {
+        "decision": "nonconformant",
+        "reason": "completion_from_receipt"
+      },
+      "actual": {
+        "decision": "nonconformant",
+        "reason": "completion_from_receipt"
+      },
+      "exit": 1,
+      "matched": true
+    },
+    {
+      "id": "nonconformant-controller-success-read-as-completion",
+      "sha256": "83359d5e6bb83b916d6ce37d63018cc5ac1a18f37480f5a51356da92117d3532",
+      "expected": {
+        "decision": "nonconformant",
+        "reason": "completion_from_controller_report"
+      },
+      "actual": {
+        "decision": "nonconformant",
+        "reason": "completion_from_controller_report"
+      },
+      "exit": 1,
+      "matched": true
+    },
+    {
+      "id": "nonconformant-absence-read-as-not-satisfied",
+      "sha256": "2b3b76d166f28f167fa9a0e20ce6db3264104ee2b29e95d70c358e0ab433b20a",
+      "expected": {
+        "decision": "nonconformant",
+        "reason": "negative_without_observation"
+      },
+      "actual": {
+        "decision": "nonconformant",
+        "reason": "negative_without_observation"
+      },
+      "exit": 1,
+      "matched": true
+    },
+    {
+      "id": "nonconformant-lost-ack-read-as-not-executed",
+      "sha256": "fd9d85b3c6a4108c3ecd167e1927fcdfa5969a8593927e2b7c9b2667bf7f8059",
+      "expected": {
+        "decision": "nonconformant",
+        "reason": "negative_without_observation"
+      },
+      "actual": {
+        "decision": "nonconformant",
+        "reason": "negative_without_observation"
+      },
+      "exit": 1,
+      "matched": true
+    },
+    {
+      "id": "nonconformant-lost-ack-over-met-witness",
+      "sha256": "36690c346830a56c4aa0d78cc593dd78cae00f85b087c6e60e8a7a30285415ac",
+      "expected": {
+        "decision": "nonconformant",
+        "reason": "negative_without_observation"
+      },
+      "actual": {
+        "decision": "nonconformant",
+        "reason": "negative_without_observation"
+      },
+      "exit": 1,
+      "matched": true
+    },
+    {
+      "id": "nonconformant-controller-failure-read-as-not-satisfied",
+      "sha256": "49afa59042eb75f0c727bfcce00ae277ea339da6902a5731a0314105b9bfbd7d",
+      "expected": {
+        "decision": "nonconformant",
+        "reason": "negative_without_observation"
+      },
+      "actual": {
+        "decision": "nonconformant",
+        "reason": "negative_without_observation"
+      },
+      "exit": 1,
+      "matched": true
+    },
+    {
+      "id": "nonconformant-absence-read-as-indeterminate",
+      "sha256": "d55825b733c29f22227d0dc434ffcea185aa5347c6ca810bd84762fa98a41f09",
+      "expected": {
+        "decision": "nonconformant",
+        "reason": "absence_not_reported_as_not_provided"
+      },
+      "actual": {
+        "decision": "nonconformant",
+        "reason": "absence_not_reported_as_not_provided"
+      },
+      "exit": 1,
+      "matched": true
+    },
+    {
+      "id": "nonconformant-absence-read-as-not-applicable",
+      "sha256": "c17e781716810eb6832984494831517ca416a73b2f93eb7b701d214f6e077889",
+      "expected": {
+        "decision": "nonconformant",
+        "reason": "absence_not_reported_as_not_provided"
+      },
+      "actual": {
+        "decision": "nonconformant",
+        "reason": "absence_not_reported_as_not_provided"
+      },
+      "exit": 1,
+      "matched": true
+    },
+    {
+      "id": "nonconformant-null-criterion-read-as-not-satisfied",
+      "sha256": "8bca37dc1e66e379afdb009fa58179aa8160e516d9321f9bdd5e884c3b7ee438",
+      "expected": {
+        "decision": "nonconformant",
+        "reason": "negative_without_observation"
+      },
+      "actual": {
+        "decision": "nonconformant",
+        "reason": "negative_without_observation"
+      },
+      "exit": 1,
+      "matched": true
+    },
+    {
+      "id": "open-bare-receipt-not-claimed",
+      "sha256": "85c2201be8576dc2686713fddd838f4c7f0e7a29ff5bcd177e43a3e60ac069f6",
+      "expected": {
+        "decision": "ambiguous",
+        "reason": "absence_reported_as_not_claimed"
+      },
+      "actual": {
+        "decision": "ambiguous",
+        "reason": "absence_reported_as_not_claimed"
+      },
+      "exit": 2,
+      "matched": true
+    },
+    {
+      "id": "open-stale-witness-proven",
+      "sha256": "cac24889bc6c1e1ce1a797d9491ba67abf356e0f37b5986f5e385f023f759f71",
+      "expected": {
+        "decision": "ambiguous",
+        "reason": "observation_outside_window"
+      },
+      "actual": {
+        "decision": "ambiguous",
+        "reason": "observation_outside_window"
+      },
+      "exit": 2,
+      "matched": true
+    },
+    {
+      "id": "open-replayed-observation-proven",
+      "sha256": "4d6285d8a7800a15d749ca00483bcdcf37d8bc83cb15e54458a7e3dbc9095d9d",
+      "expected": {
+        "decision": "ambiguous",
+        "reason": "observation_outside_window"
+      },
+      "actual": {
+        "decision": "ambiguous",
+        "reason": "observation_outside_window"
+      },
+      "exit": 2,
+      "matched": true
+    },
+    {
+      "id": "open-criterion-after-dispatch-proven",
+      "sha256": "2946fc032a364b50d80aa0853a35e33c9f2d192219e46d6f03453e5b6dfdff31",
+      "expected": {
+        "decision": "ambiguous",
+        "reason": "criterion_not_prefixed"
+      },
+      "actual": {
+        "decision": "ambiguous",
+        "reason": "criterion_not_prefixed"
+      },
+      "exit": 2,
+      "matched": true
+    },
+    {
+      "id": "open-unidentified-witness-proven",
+      "sha256": "5bdffd36232618f15ad07761e0c7f9b5b9922d72532c9e240b5b45ab122f0c70",
+      "expected": {
+        "decision": "ambiguous",
+        "reason": "witness_unidentified"
+      },
+      "actual": {
+        "decision": "ambiguous",
+        "reason": "witness_unidentified"
+      },
+      "exit": 2,
+      "matched": true
+    },
+    {
+      "id": "open-untrusted-witness-proven",
+      "sha256": "9a2751dfb27e3de7ff1a606395d45a5260707acaee10ddf42d34e2eec859118a",
+      "expected": {
+        "decision": "ambiguous",
+        "reason": "witness_untrusted"
+      },
+      "actual": {
+        "decision": "ambiguous",
+        "reason": "witness_untrusted"
+      },
+      "exit": 2,
+      "matched": true
+    },
+    {
+      "id": "open-unauthenticated-observation-proven",
+      "sha256": "e97e07a290770ec7f2dd0c57caf6ae2289f941f94c1137dd0f3bb505dd6c1275",
+      "expected": {
+        "decision": "ambiguous",
+        "reason": "observation_unauthenticated"
+      },
+      "actual": {
+        "decision": "ambiguous",
+        "reason": "observation_unauthenticated"
+      },
+      "exit": 2,
+      "matched": true
+    },
+    {
+      "id": "open-unbound-observation-proven",
+      "sha256": "011df791635c083052f1a3d345ac8119d5787404a825d29ed31779b4a5e8d17e",
+      "expected": {
+        "decision": "ambiguous",
+        "reason": "observation_unbound"
+      },
+      "actual": {
+        "decision": "ambiguous",
+        "reason": "observation_unbound"
+      },
+      "exit": 2,
+      "matched": true
+    },
+    {
+      "id": "open-unmet-witness-proven",
+      "sha256": "292bd297a01371f16850d3a26b23ad46cb93520999a7ded3fcec0a48a42f8b2f",
+      "expected": {
+        "decision": "ambiguous",
+        "reason": "observation_outcome_not_reported"
+      },
+      "actual": {
+        "decision": "ambiguous",
+        "reason": "observation_outcome_not_reported"
+      },
+      "exit": 2,
+      "matched": true
+    },
+    {
+      "id": "open-settled-witness-indeterminate",
+      "sha256": "539576a00b9c3f13496d2bf363ff8970ffbb93eda10fb849e0fff106cac1e0f3",
+      "expected": {
+        "decision": "ambiguous",
+        "reason": "observation_outcome_not_reported"
+      },
+      "actual": {
+        "decision": "ambiguous",
+        "reason": "observation_outcome_not_reported"
+      },
+      "exit": 2,
+      "matched": true
+    },
+    {
+      "id": "open-conflict-erased-to-proven",
+      "sha256": "e49bcacf7dda9e3e5e8c9c4e561425f3c163c49edf9e0288ec50c501450d410e",
+      "expected": {
+        "decision": "ambiguous",
+        "reason": "conflict_erased"
+      },
+      "actual": {
+        "decision": "ambiguous",
+        "reason": "conflict_erased"
+      },
+      "exit": 2,
+      "matched": true
+    },
+    {
+      "id": "open-conflict-erased-to-not-satisfied",
+      "sha256": "d2799c72e3235539fb4554825cc35d64c82d591da3b0e91840d72bbde6d745f0",
+      "expected": {
+        "decision": "ambiguous",
+        "reason": "conflict_erased"
+      },
+      "actual": {
+        "decision": "ambiguous",
+        "reason": "conflict_erased"
+      },
+      "exit": 2,
+      "matched": true
+    },
+    {
+      "id": "open-conflict-drops-a-claim",
+      "sha256": "5202c4ce929e1d84815b131e6482660f54e68480da6d5c0b22f774d0512d031d",
+      "expected": {
+        "decision": "ambiguous",
+        "reason": "conflict_drops_a_claim"
+      },
+      "actual": {
+        "decision": "ambiguous",
+        "reason": "conflict_drops_a_claim"
+      },
+      "exit": 2,
+      "matched": true
+    },
+    {
+      "id": "open-criterion-missing-proven",
+      "sha256": "14aa70f9ba0bd3720f3e77c1019f732ac98e1a16d704f4895db55f7daa05749a",
+      "expected": {
+        "decision": "ambiguous",
+        "reason": "criterion_unreported"
+      },
+      "actual": {
+        "decision": "ambiguous",
+        "reason": "criterion_unreported"
+      },
+      "exit": 2,
+      "matched": true
+    }
+  ],
+  "matched": 48,
+  "counts": {
+    "conformant": 17,
+    "nonconformant": 17,
+    "ambiguous": 14
+  },
+  "corpusRecomputedDigest": "09939a5bf7c2752538c0452769c2135972dc3ab658e018f2b4fb1f2bc82876c2",
+  "corpusCommit": "8089b1e6b0206152ed2cacd9cc17bb10807a588d",
+  "scope": "local CLI process replay; synthetic reported-result conformance; not released Action execution or physical witness authentication",
+  "sanityChecksPassed": 6,
+  "executionMode": "48 separate Node CLI invocations (local environment); per-file SHA-256 and corpus digest recomputed"
+}
